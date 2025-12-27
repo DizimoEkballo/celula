@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Relatório de Célula</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Relatório de Célula</h1>
+</header>
+
+<main>
+    <section>
+        <form id="relatorioForm">
+
+            <div class="campo">
+                <label for="lider">Nome do Líder da Célula *</label>
+                <input type="text" id="lider" name="lider" required>
+            </div>
+
+            <div class="campo">
+                <label for="nomeCelula">Nome da Célula *</label>
+                <input type="text" id="nomeCelula" name="nomeCelula" required>
+            </div>
+
+            <div class="campo">
+                <label for="semana">Semana de Preenchimento *</label>
+                <select id="semana" name="semana" required>
+                    <option value="">Selecione</option>
+                    <option value="1">Primeira Semana</option>
+                    <option value="2">Segunda Semana</option>
+                    <option value="3">Terceira Semana</option>
+                    <option value="4">Quarta Semana</option>
+                    <option value="5">Quinta Semana</option>
+                </select>
+            </div>
+
+            <section class="membros">
+                <h2>Membros da Célula</h2>
+                <p>Preencha até 30 membros (nome obrigatório se selecionar o tipo).</p>
+
+                <!-- Lista de 30 membros -->
+                <div id="listaMembros"></div>
+            </section>
+
+            <div class="campo">
+                <label for="observacoes">Observações</label>
+                <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Enviar Relatório</button>
+
+            <p id="mensagemSucesso" class="sucesso" aria-live="polite"></p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 - Relatório de Célula</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
